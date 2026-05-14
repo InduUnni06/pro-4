@@ -1,0 +1,35 @@
+body{
+  font-family: Arial;
+  background-color: #FFC0CB;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+
+.container{
+  background:white;
+  padding:30px;
+  border-radius:10px;
+  width:350px;
+  text-align:center;
+  box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+button{
+  padding:10px 20px;
+  border:none;
+  background:pink;
+  color:white;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+button:hover{
+  background:blue;
+}
+
+#output{
+  margin-top:20px;
+  font-size:18px;
+}
